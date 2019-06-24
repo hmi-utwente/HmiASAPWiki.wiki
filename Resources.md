@@ -7,7 +7,7 @@ To get additional voices installed, here's a list of some useful resources. The 
 ## Dutch Voices
 ### Microsoft Frank
 * Name: "Microsoft Frank"
-* Link: Normally via "Region and Language" -> "Add a language" -> "Nederlands". Add the Text-To-Speech Engine.
+* Installation: Normally via "Region and Language" -> "Add a language" -> "Nederlands". Add the Text-To-Speech Engine.
 * Alt link: https://www.visio.org/revalidatie-en-advies/hulpmiddelen/computer/windows-computer/windows-10-zomerupdate/microsoft-frank-in-nvda/
 
 ### Microsoft Hanna 
@@ -17,7 +17,7 @@ To get additional voices installed, here's a list of some useful resources. The 
 
 ### Microsoft Bart (Flemish) 
 * Name: "Microsoft Bart"
-* Link: Normally via "Region and Language" -> "Add a language" -> "Nederlands (Vlaams)". Add the Text-To-Speech Engine.
+* Installation: Normally via "Region and Language" -> "Add a language" -> "Nederlands (Vlaams)". Add the Text-To-Speech Engine.
 
 
 
