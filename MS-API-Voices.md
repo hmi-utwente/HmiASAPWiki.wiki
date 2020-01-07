@@ -43,4 +43,4 @@
 - Open the .reg file with a text editor. There are two paths, in both paths, change the `..\Speech_OneCore\..` part to `..\Speech\..`. Save the file.
 - Double click the .reg file to import it to the registry. The voice should have an entry now in the original folder, and be available to the Microsoft SAPI right away.
 
-Also have a look at this guide in case you need more details, there seems to be some differences in their method to make voices available for 32bit and 64bit SAPI by adding an entry to Wow6432node: https://www.ghacks.net/2018/08/11/unlock-all-windows-10-tts-voices-system-wide-to-get-more-of-them/
+Also have a look at this guide in case you need more details, there seems to be some differences in their method to make voices available for 32bit and 64bit SAPI by adding an entry to WOW6432node: https://www.ghacks.net/2018/08/11/unlock-all-windows-10-tts-voices-system-wide-to-get-more-of-them/
